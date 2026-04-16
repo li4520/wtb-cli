@@ -1,0 +1,35 @@
+{
+  "tooks": 3,
+  "cache": false,
+  "loc": {
+    "Latitude": 40.7506,
+    "Longitude": -73.9972,
+    "Address": "10001",
+    "ZipCode": "10001",
+    "State": "NY",
+    "Country": "US",
+    "Source": "request",
+    "RegionIsMetric": false,
+    "CurrencySymbol": "$",
+    "ISOCurrencySymbol": "USD",
+    "IsDefaultLocation": false
+  },
+  "avgdst": 0,
+  "mindst": 0,
+  "maxdst": 0,
+  "avgp": 0,
+  "minp": 0,
+  "maxp": 0,
+  "nbres": 0,
+  "nbrefret": 0,
+  "d": [],
+  "prd": {
+    "id": "0035000979087",
+    "ean": "0035000979087",
+    "pid": "0035000979087_US",
+    "pbr": "Example Brand",
+    "pname": "Example Whitening Pen",
+    "srcpid": "61039126",
+    "mpn": "61039126"
+  }
+}
